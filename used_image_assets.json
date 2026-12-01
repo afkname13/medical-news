@@ -1,13 +1,6 @@
 [
   {
     "source": "unsplash",
-    "asset_id": "ve2BoRkMAfo",
-    "asset_url": "https://images.unsplash.com/photo-1634059093108-91347680d1b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw0fHxhbHpoZWltZXIlMjBsZWF2ZSUyMG1hcmslMjBicmFpbiUyMGJpb21lZGljYWwlMjBtaWNyb3Njb3B5fGVufDB8MXx8fDE3ODg0NTUwNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "alzheimer leave mark brain biomedical microscopy",
-    "concept_signature": "alzheimer biomedical brain leave mark microscopy"
-  },
-  {
-    "source": "unsplash",
     "asset_id": "9GoOkNAEcCQ",
     "asset_url": "https://images.unsplash.com/photo-1728675437273-d83d4cfaf938?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw0fHxhbHpoZWltZXIlMjBsZWF2ZSUyMG1hcmslMjBicmFpbiUyMHNjaWVudGlmaWMlMjB2aXN1YWxpemF0aW9ufGVufDB8MXx8fDE3ODg0NjUyNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "alzheimer leave mark brain scientific visualization",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/8828600/pexels-photo-8828600.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "global pulse survey countries scientific visualization",
     "concept_signature": "countries global pulse scientific survey visualization"
+  },
+  {
+    "source": "unsplash",
+    "asset_id": "mAGZNECMcUg",
+    "asset_url": "https://images.unsplash.com/photo-1605289982774-9a6fef564df8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxfHx2b2x1bnRlZXJzJTIwZWJvbGElMjBjYW5kaWRhdGUlMjB2YWNjaW5lJTIwc2NpZW50aWZpYyUyMHZpc3VhbGl6YXRpb258ZW58MHwxfHx8MTc5NjEyNTk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "query": "volunteers ebola candidate vaccine scientific visualization",
+    "concept_signature": "candidate ebola scientific vaccine visualization volunteers"
   }
 ]
