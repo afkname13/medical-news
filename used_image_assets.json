@@ -1,12 +1,5 @@
 [
   {
-    "source": "unsplash",
-    "asset_id": "bV_P23FXxhI",
-    "asset_url": "https://images.unsplash.com/photo-1716637644831-e046c73be197?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw1fHxicmFpbiUyMHNjYW4lMjBtZWRpY2FsJTIwcGhvdG9ncmFwaHl8ZW58MHwxfHx8MTc4ODQ4MzU3MHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "brain scan medical photography",
-    "concept_signature": "brain photography scan"
-  },
-  {
     "source": "pexels",
     "asset_id": "6011605",
     "asset_url": "https://images.pexels.com/photos/6011605/pexels-photo-6011605.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.unsplash.com/photo-1594922731196-24eda2b9194a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwyfHxkcnVnJTIwYnVybnMlMjBldmVuJTIwZGlldCUyMG1lZGljYWwlMjBwaG90b2dyYXBoeXxlbnwwfDF8fHwxNzk2MjEyMjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "drug burns even diet medical photography",
     "concept_signature": "burns diet drug even photography"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "7723609",
+    "asset_url": "https://images.pexels.com/photos/7723609/pexels-photo-7723609.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "reveals deadly brain cancer difficult medical research laboratory",
+    "concept_signature": "brain cancer deadly difficult laboratory reveals"
   }
 ]
