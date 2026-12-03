@@ -1,13 +1,6 @@
 [
   {
     "source": "pexels",
-    "asset_id": "8669898",
-    "asset_url": "https://images.pexels.com/photos/8669898/pexels-photo-8669898.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "ozempic wegovy have unexpected scientific visualization",
-    "concept_signature": "have ozempic scientific unexpected visualization wegovy"
-  },
-  {
-    "source": "pexels",
     "asset_id": "30338195",
     "asset_url": "https://images.pexels.com/photos/30338195/pexels-photo-30338195.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "sleep laboratory medical photography",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.unsplash.com/photo-1744983185515-bd4c66d8b547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxMHx8bm90YWJsZSUyMGFkdmFuY2VzJTIwbmF0dXJlJTIwbWVkaWNpbmUlMjBtZWRpY2FsJTIwcGhvdG9ncmFwaHl8ZW58MHwxfHx8MTc5NjMxMzI5MXww&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "notable advances nature medicine medical photography",
     "concept_signature": "advances medicine nature notable photography"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "8442145",
+    "asset_url": "https://images.pexels.com/photos/8442145/pexels-photo-8442145.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "notable advances nature medicine published medical research laboratory",
+    "concept_signature": "advances laboratory medicine nature notable published"
   }
 ]
