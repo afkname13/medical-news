@@ -1,12 +1,5 @@
 [
   {
-    "source": "pexels",
-    "asset_id": "30338195",
-    "asset_url": "https://images.pexels.com/photos/30338195/pexels-photo-30338195.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "sleep laboratory medical photography",
-    "concept_signature": "laboratory photography sleep"
-  },
-  {
     "source": "unsplash",
     "asset_id": "8jfIIrkHeII",
     "asset_url": "https://images.unsplash.com/photo-1631556096543-23fdcb5896da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwzfHxtaWNyb3Njb3BlJTIwY2VsbHN8ZW58MHwxfHx8MTc4ODgzMDAxMXww&ixlib=rb-4.1.0&q=80&w=1080",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/8442145/pexels-photo-8442145.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "notable advances nature medicine published medical research laboratory",
     "concept_signature": "advances laboratory medicine nature notable published"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "37676452",
+    "asset_url": "https://images.pexels.com/photos/37676452/pexels-photo-37676452.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "notable advances nature medicine biomedical microscopy",
+    "concept_signature": "advances biomedical medicine microscopy nature notable"
   }
 ]
