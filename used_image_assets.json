@@ -1,13 +1,6 @@
 [
   {
     "source": "pexels",
-    "asset_id": "7544829",
-    "asset_url": "https://images.pexels.com/photos/7544829/pexels-photo-7544829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "scientists find signs extreme aging and medical photography",
-    "concept_signature": "aging extreme find photography signs"
-  },
-  {
-    "source": "pexels",
     "asset_id": "8442527",
     "asset_url": "https://images.pexels.com/photos/8442527/pexels-photo-8442527.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "photography biomedical researcher sterile lab attire medical photography",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/8539457/pexels-photo-8539457.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "notable advances nature medicine clinical research",
     "concept_signature": "advances medicine nature notable"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "8442108",
+    "asset_url": "https://images.pexels.com/photos/8442108/pexels-photo-8442108.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "oncology researchers analyzing glowing holographic models medical photography",
+    "concept_signature": "analyzing glowing holographic models oncology researchers"
   }
 ]
