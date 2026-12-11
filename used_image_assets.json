@@ -1,13 +1,6 @@
 [
   {
     "source": "unsplash",
-    "asset_id": "tLI5KpfTC2s",
-    "asset_url": "https://images.unsplash.com/photo-1748404456485-f5eeb18011d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw0fHxuZXVyb3NjaWVuY2UlMjBsYWIlMjBtZWRpY2FsJTIwcGhvdG9ncmFwaHl8ZW58MHwxfHx8MTc4OTU4MDM4NHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "neuroscience lab medical photography",
-    "concept_signature": "neuroscience photography"
-  },
-  {
-    "source": "unsplash",
     "asset_id": "g3PwRvJPcjM",
     "asset_url": "https://images.unsplash.com/photo-1770836037423-641b7c358bec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw4fHxuZXVyb2xvZ3klMjByZXNlYXJjaCUyMG1lZGljYWwlMjBwaG90b2dyYXBoeXxlbnwwfDF8fHwxNzg5NTg5NTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "neurology research medical photography",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/9408870/pexels-photo-9408870.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "cardiologist analyzing echocardiogram heart scan dual medical photography",
     "concept_signature": "analyzing cardiologist dual echocardiogram heart scan"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "36930469",
+    "asset_url": "https://images.pexels.com/photos/36930469/pexels-photo-36930469.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "uncovers hidden ozempic side medical photography",
+    "concept_signature": "hidden ozempic photography side uncovers"
   }
 ]
