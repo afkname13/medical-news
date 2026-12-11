@@ -1,13 +1,6 @@
 [
   {
     "source": "unsplash",
-    "asset_id": "fNdg4FcdzLo",
-    "asset_url": "https://images.unsplash.com/photo-1728675438151-40eda12b38f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw3fHxicmFpbiUyMHNjYW4lMjBtZWRpY2FsJTIwcGhvdG9ncmFwaHl8ZW58MHwxfHx8MTc4OTYwODM5OHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "brain scan medical photography",
-    "concept_signature": "brain photography scan"
-  },
-  {
-    "source": "unsplash",
     "asset_id": "bi3VLM6DmiA",
     "asset_url": "https://images.unsplash.com/photo-1631556761867-50fd6cf7f0bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxM3x8aGlkZGVuJTIwaW1tdW5lJTIwb3JnYW4lMjBza3VsbCUyMGhlbHAlMjBtZWRpY2FsJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDB8MXx8fDE3ODk2NjY3NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "hidden immune organ skull help medical research laboratory",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/8442563/pexels-photo-8442563.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "sleep laboratory medical photography",
     "concept_signature": "laboratory photography sleep"
+  },
+  {
+    "source": "unsplash",
+    "asset_id": "zna7XRjnc6k",
+    "asset_url": "https://images.unsplash.com/photo-1707079346045-58fed6cde83a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw3fHxtaWNyb3Njb3BlJTIwY2VsbHN8ZW58MHwxfHx8MTc5Njk5MDU2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "query": "microscope cells",
+    "concept_signature": "cells microscope"
   }
 ]
