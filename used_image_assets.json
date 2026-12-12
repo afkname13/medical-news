@@ -1,13 +1,6 @@
 [
   {
     "source": "unsplash",
-    "asset_id": "-TYudK6ZbGw",
-    "asset_url": "https://images.unsplash.com/photo-1670405080668-6a7b8e26c313?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxMXx8aGlkZGVuJTIwaW1tdW5lJTIwb3JnYW4lMjBza3VsbCUyMHNjaWVudGlmaWMlMjB2aXN1YWxpemF0aW9ufGVufDB8MXx8fDE3ODk2OTQyNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "hidden immune organ skull scientific visualization",
-    "concept_signature": "hidden immune organ scientific skull visualization"
-  },
-  {
-    "source": "unsplash",
     "asset_id": "A6MF_mnQ3ow",
     "asset_url": "https://images.unsplash.com/photo-1631049129023-3b03d6d9b8bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxfHxwaG90b2dyYXBoeSUyMG5ldXJvJTIwb25jb2xvZ3klMjBleGFtaW5pbmclMjBmbHVvcmVzY2VudCUyMGNvbmZvY2FsJTIwbWVkaWNhbCUyMHBob3RvZ3JhcGh5fGVufDB8MXx8fDE3ODk3NTExOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "photography neuro oncology examining fluorescent confocal medical photography",
@@ -1396,6 +1389,13 @@
     "source": "unsplash",
     "asset_id": "zna7XRjnc6k",
     "asset_url": "https://images.unsplash.com/photo-1707079346045-58fed6cde83a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw3fHxtaWNyb3Njb3BlJTIwY2VsbHN8ZW58MHwxfHx8MTc5NzA2NTMwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "query": "microscope cells",
+    "concept_signature": "cells microscope"
+  },
+  {
+    "source": "unsplash",
+    "asset_id": "zna7XRjnc6k",
+    "asset_url": "https://images.unsplash.com/photo-1707079346045-58fed6cde83a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw3fHxtaWNyb3Njb3BlJTIwY2VsbHN8ZW58MHwxfHx8MTc5NzA3ODA0MXww&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "microscope cells",
     "concept_signature": "cells microscope"
   }
