@@ -1,13 +1,6 @@
 [
   {
     "source": "unsplash",
-    "asset_id": "iIo6hxhh4Ls",
-    "asset_url": "https://images.unsplash.com/photo-1707079918070-7962c5084643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw2fHxoaWRkZW4lMjBpbW11bmUlMjBvcmdhbiUyMGNsaW5pY2FsJTIwaW1hZ2V8ZW58MHwxfHx8MTc4OTg2NjY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "hidden immune organ clinical image",
-    "concept_signature": "hidden immune organ"
-  },
-  {
-    "source": "unsplash",
     "asset_id": "J8fXxhqTJ0U",
     "asset_url": "https://images.unsplash.com/photo-1576765608741-911f44c98546?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxNHx8cmVzdG9yZSUyMGJyYWluJTIwcHJvdGVpbiUyMHJldmVyc2UlMjBzaWducyUyMG1lZGljYWwlMjByZXNlYXJjaCUyMGxhYm9yYXRvcnl8ZW58MHwxfHx8MTc4OTkyMzA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "restore brain protein reverse signs medical research laboratory",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/41159843/pexels-photo-41159843.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "fluorescence microscopy immune cells attacking lung medical photography",
     "concept_signature": "attacking cells fluorescence immune lung microscopy"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "9768453",
+    "asset_url": "https://images.pexels.com/photos/9768453/pexels-photo-9768453.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "vitamin compound could unlock biomedical microscopy",
+    "concept_signature": "biomedical compound could microscopy unlock vitamin"
   }
 ]
