@@ -1,12 +1,5 @@
 [
   {
-    "source": "unsplash",
-    "asset_id": "n5GgAs1_RXQ",
-    "asset_url": "https://images.unsplash.com/photo-1659959103888-ea4ab754e6f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw4fHxyZXN0b3JlJTIwYnJhaW4lMjBwcm90ZWluJTIwcmV2ZXJzZSUyMHNjaWVudGlmaWMlMjB2aXN1YWxpemF0aW9ufGVufDB8MXx8fDE3ODk5NTI4MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "restore brain protein reverse scientific visualization",
-    "concept_signature": "brain protein restore reverse scientific visualization"
-  },
-  {
     "source": "pexels",
     "asset_id": "8442498",
     "asset_url": "https://images.pexels.com/photos/8442498/pexels-photo-8442498.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.unsplash.com/photo-1744829903372-6e6f254780bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxNXx8Y2FyZGlvbG9naXN0cyUyMGFuZCUyMHNjaWVudGlzdHMlMjBtb2Rlcm4lMjBob3NwaXRhbCUyMGFuYWx5emluZyUyMG1lZGljYWwlMjBwaG90b2dyYXBoeXxlbnwwfDF8fHwxNzk3MzQwOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "cardiologists and scientists modern hospital analyzing medical photography",
     "concept_signature": "analyzing cardiologists hospital modern photography"
+  },
+  {
+    "source": "unsplash",
+    "asset_id": "mcEUiZEBR2c",
+    "asset_url": "https://images.unsplash.com/photo-1715111966405-05b32356a290?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxMnx8Y29tbW9uJTIwZGlhYmV0ZXMlMjBkcnVnJTIwZmlnaHRzJTIwaGVhcnQlMjBkYW1hZ2luZyUyMG1lZGljYWwlMjBwaG90b2dyYXBoeXxlbnwwfDF8fHwxNzk3MzUzMzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "query": "common diabetes drug fights heart damaging medical photography",
+    "concept_signature": "common damaging diabetes drug fights heart"
   }
 ]
