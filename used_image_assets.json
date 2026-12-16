@@ -1,13 +1,6 @@
 [
   {
     "source": "unsplash",
-    "asset_id": "vmlLClilc7k",
-    "asset_url": "https://images.unsplash.com/photo-1617481507495-221a4f47b8b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBkb2VzbiUyMGhhdmUlMjBrZWVwJTIwc2NpZW50aWZpYyUyMHZpc3VhbGl6YXRpb258ZW58MHwxfHx8MTc5MDEwODAwOXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "coffee doesn have keep scientific visualization",
-    "concept_signature": "coffee doesn have keep scientific visualization"
-  },
-  {
-    "source": "unsplash",
     "asset_id": "ho7ZZF2ebcU",
     "asset_url": "https://images.unsplash.com/photo-1546379753-abb7fd8cfb93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwyfHxjb2ZmZWUlMjBkb2VzbiUyMGhhdmUlMjBrZWVwJTIweW91JTIwYXdha2UlMjBtZWRpY2FsJTIwcGhvdG9ncmFwaHl8ZW58MHwxfHx8MTc5MDEyNzA5MHww&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "coffee doesn have keep you awake medical photography",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/7108341/pexels-photo-7108341.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "photography cardiology where researchers examine fluorescent medical photography",
     "concept_signature": "cardiology examine fluorescent photography researchers where"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "8965148",
+    "asset_url": "https://images.pexels.com/photos/8965148/pexels-photo-8965148.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "common diabetes drug fights medical photography",
+    "concept_signature": "common diabetes drug fights photography"
   }
 ]
