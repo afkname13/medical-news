@@ -1,13 +1,6 @@
 [
   {
     "source": "pexels",
-    "asset_id": "8442498",
-    "asset_url": "https://images.pexels.com/photos/8442498/pexels-photo-8442498.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "chronic stress quietly reshaping your medical research laboratory",
-    "concept_signature": "chronic laboratory quietly reshaping stress your"
-  },
-  {
-    "source": "pexels",
     "asset_id": "6753426",
     "asset_url": "https://images.pexels.com/photos/6753426/pexels-photo-6753426.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "chronic stress may quietly reshaping your medical photography",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.unsplash.com/photo-1715111966405-05b32356a290?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxMnx8Y29tbW9uJTIwZGlhYmV0ZXMlMjBkcnVnJTIwZmlnaHRzJTIwaGVhcnQlMjBkYW1hZ2luZyUyMG1lZGljYWwlMjBwaG90b2dyYXBoeXxlbnwwfDF8fHwxNzk3MzUzMzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "common diabetes drug fights heart damaging medical photography",
     "concept_signature": "common damaging diabetes drug fights heart"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "8965145",
+    "asset_url": "https://images.pexels.com/photos/8965145/pexels-photo-8965145.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "common diabetes drug fights heart medical research laboratory",
+    "concept_signature": "common diabetes drug fights heart laboratory"
   }
 ]
