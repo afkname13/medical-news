@@ -1,13 +1,6 @@
 [
   {
     "source": "unsplash",
-    "asset_id": "ho7ZZF2ebcU",
-    "asset_url": "https://images.unsplash.com/photo-1546379753-abb7fd8cfb93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwyfHxjb2ZmZWUlMjBkb2VzbiUyMGhhdmUlMjBrZWVwJTIweW91JTIwYXdha2UlMjBtZWRpY2FsJTIwcGhvdG9ncmFwaHl8ZW58MHwxfHx8MTc5MDEyNzA5MHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "coffee doesn have keep you awake medical photography",
-    "concept_signature": "awake coffee doesn have keep photography"
-  },
-  {
-    "source": "unsplash",
     "asset_id": "t4bpI1lXVH0",
     "asset_url": "https://images.unsplash.com/photo-1587734361993-0033759da68b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw3fHxjb2ZmZWUlMjBkb2VzbiUyMGhhdmUlMjBrZWVwJTIwY2xpbmljYWwlMjByZXNlYXJjaHxlbnwwfDF8fHwxNzkwMTg1OTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "coffee doesn have keep clinical research",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/8965148/pexels-photo-8965148.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "common diabetes drug fights medical photography",
     "concept_signature": "common diabetes drug fights photography"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "8325974",
+    "asset_url": "https://images.pexels.com/photos/8325974/pexels-photo-8325974.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "could spot early signs alzheimer medical research laboratory",
+    "concept_signature": "alzheimer could early laboratory signs spot"
   }
 ]
