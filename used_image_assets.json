@@ -1,12 +1,5 @@
 [
   {
-    "source": "unsplash",
-    "asset_id": "-g0hb5vqnOA",
-    "asset_url": "https://images.unsplash.com/photo-1642021809882-1b08fd10ccb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw2fHxjb2ZmZWUlMjBkb2VzbiUyMGhhdmUlMjBrZWVwJTIwbWVkaWNhbCUyMHBob3RvZ3JhcGh5fGVufDB8MXx8fDE3OTAxOTUyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "coffee doesn have keep medical photography",
-    "concept_signature": "coffee doesn have keep photography"
-  },
-  {
     "source": "pexels",
     "asset_id": "36730910",
     "asset_url": "https://images.pexels.com/photos/36730910/pexels-photo-36730910.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.unsplash.com/photo-1770836037704-44bd8c7b6978?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxNXx8bmV1cm9sb2dpc3QlMjBhbmFseXppbmclMjB2b2NhbCUyMGZyZXF1ZW5jeSUyMHdhdmUlMjBwYXR0ZXJucyUyMG1lZGljYWwlMjBwaG90b2dyYXBoeXxlbnwwfDF8fHwxNzk3NjI4NDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "neurologist analyzing vocal frequency wave patterns medical photography",
     "concept_signature": "analyzing frequency neurologist patterns vocal wave"
+  },
+  {
+    "source": "unsplash",
+    "asset_id": "END14vM3wsQ",
+    "asset_url": "https://images.unsplash.com/photo-1770836037423-d48c88ec60b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxNHx8Y291bGQlMjBzcG90JTIwZWFybHklMjBzaWducyUyMG1lZGljYWwlMjBwaG90b2dyYXBoeXxlbnwwfDF8fHwxNzk3NjQ2NDQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "query": "could spot early signs medical photography",
+    "concept_signature": "could early photography signs spot"
   }
 ]
