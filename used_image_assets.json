@@ -1,13 +1,6 @@
 [
   {
     "source": "unsplash",
-    "asset_id": "H6A0DB8BJdU",
-    "asset_url": "https://images.unsplash.com/photo-1743792930023-774d74a015cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxMXx8bW9yZSUyMHNsZWVwJTIwbGlua2VkJTIwbG93ZXIlMjBiaW9tZWRpY2FsJTIwbWljcm9zY29weXxlbnwwfDF8fHwxNzkwMjgxOTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "more sleep linked lower biomedical microscopy",
-    "concept_signature": "biomedical linked lower microscopy more sleep"
-  },
-  {
-    "source": "unsplash",
     "asset_id": "-u2OrY9ftGw",
     "asset_url": "https://images.unsplash.com/photo-1705167067074-3120938950d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw4fHxtb3JlJTIwc2xlZXAlMjBsaW5rZWQlMjBsb3dlciUyMHNjaWVudGlmaWMlMjB2aXN1YWxpemF0aW9ufGVufDB8MXx8fDE3OTAyOTk5MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "more sleep linked lower scientific visualization",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/10813068/pexels-photo-10813068.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "could spot early signs scientific visualization",
     "concept_signature": "could early scientific signs spot visualization"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "8770719",
+    "asset_url": "https://images.pexels.com/photos/8770719/pexels-photo-8770719.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "could spot early signs clinical research",
+    "concept_signature": "could early signs spot"
   }
 ]
