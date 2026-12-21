@@ -1,12 +1,5 @@
 [
   {
-    "source": "pexels",
-    "asset_id": "9408869",
-    "asset_url": "https://images.pexels.com/photos/9408869/pexels-photo-9408869.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "sleep monitoring eeg medical photography",
-    "concept_signature": "monitoring photography sleep"
-  },
-  {
     "source": "unsplash",
     "asset_id": "qLjpoqjGoA0",
     "asset_url": "https://images.unsplash.com/photo-1546621083-17f1e50980e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw3fHxzbGVlcCUyMG1vbml0b3JpbmclMjBlZWd8ZW58MHwxfHx8MTc5MDQ1MjQ5NHww&ixlib=rb-4.1.0&q=80&w=1080",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/40350155/pexels-photo-40350155.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "these common sleep habits quietly medical research laboratory",
     "concept_signature": "common habits laboratory quietly sleep these"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "6011605",
+    "asset_url": "https://images.pexels.com/photos/6011605/pexels-photo-6011605.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "neuroscientists examining functional mri brain scans medical photography",
+    "concept_signature": "brain examining functional neuroscientists photography scans"
   }
 ]
