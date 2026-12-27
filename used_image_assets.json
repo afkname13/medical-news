@@ -2,13 +2,6 @@
   {
     "source": "unsplash",
     "asset_id": "qLjpoqjGoA0",
-    "asset_url": "https://images.unsplash.com/photo-1546621083-17f1e50980e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw3fHxzbGVlcCUyMG1vbml0b3JpbmclMjBlZWd8ZW58MHwxfHx8MTc5MDQ1MjQ5NHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "query": "sleep monitoring eeg",
-    "concept_signature": "monitoring sleep"
-  },
-  {
-    "source": "unsplash",
-    "asset_id": "qLjpoqjGoA0",
     "asset_url": "https://images.unsplash.com/photo-1546621083-17f1e50980e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw3fHxzbGVlcCUyMG1vbml0b3JpbmclMjBlZWd8ZW58MHwxfHx8MTc5MDQ3MjUyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "sleep monitoring eeg",
     "concept_signature": "monitoring sleep"
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/6011605/pexels-photo-6011605.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "neuroscientists examining functional mri brain scans medical photography",
     "concept_signature": "brain examining functional neuroscientists photography scans"
+  },
+  {
+    "source": "unsplash",
+    "asset_id": "ScWna_Usqag",
+    "asset_url": "https://images.unsplash.com/photo-1763142842692-b3e649aae313?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxMnx8YmxvY2tpbmclMjBqdXN0JTIwcHJvdGVpbiUyMHN1cGVyY2hhcmdlcyUyMGNsaW5pY2FsJTIwcmVzZWFyY2h8ZW58MHwxfHx8MTc5ODM5NjMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "query": "blocking just protein supercharges clinical research",
+    "concept_signature": "blocking just protein supercharges"
   }
 ]
