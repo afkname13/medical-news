@@ -1,13 +1,6 @@
 [
   {
     "source": "pexels",
-    "asset_id": "29197509",
-    "asset_url": "https://images.pexels.com/photos/29197509/pexels-photo-29197509.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "glucosamine popular joint supplement scientific visualization",
-    "concept_signature": "glucosamine joint popular scientific supplement visualization"
-  },
-  {
-    "source": "pexels",
     "asset_id": "29197507",
     "asset_url": "https://images.pexels.com/photos/29197507/pexels-photo-29197507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "glucosamine popular joint supplement linked faster medical photography",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/8442037/pexels-photo-8442037.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "just minutes meditation could biomedical microscopy",
     "concept_signature": "biomedical could just meditation microscopy minutes"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "7108333",
+    "asset_url": "https://images.pexels.com/photos/7108333/pexels-photo-7108333.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "photography neuroscience researcher fitting channel eeg medical photography",
+    "concept_signature": "channel fitting neuroscience photography researcher"
   }
 ]
