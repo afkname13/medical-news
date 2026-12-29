@@ -1,13 +1,6 @@
 [
   {
     "source": "pexels",
-    "asset_id": "29197507",
-    "asset_url": "https://images.pexels.com/photos/29197507/pexels-photo-29197507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "glucosamine popular joint supplement linked faster medical photography",
-    "concept_signature": "faster glucosamine joint linked popular supplement"
-  },
-  {
-    "source": "pexels",
     "asset_id": "16328960",
     "asset_url": "https://images.pexels.com/photos/16328960/pexels-photo-16328960.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "neuroscientists examining fluorescent microscopy cellular sugar medical photography",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/7108333/pexels-photo-7108333.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "photography neuroscience researcher fitting channel eeg medical photography",
     "concept_signature": "channel fitting neuroscience photography researcher"
+  },
+  {
+    "source": "pexels",
+    "asset_id": "2421467",
+    "asset_url": "https://images.pexels.com/photos/2421467/pexels-photo-2421467.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "query": "how just minutes meditation could help medical photography",
+    "concept_signature": "could help just meditation minutes photography"
   }
 ]
