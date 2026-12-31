@@ -1,13 +1,6 @@
 [
   {
     "source": "pexels",
-    "asset_id": "16328960",
-    "asset_url": "https://images.pexels.com/photos/16328960/pexels-photo-16328960.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "neuroscientists examining fluorescent microscopy cellular sugar medical photography",
-    "concept_signature": "cellular examining fluorescent microscopy neuroscientists sugar"
-  },
-  {
-    "source": "pexels",
     "asset_id": "3850727",
     "asset_url": "https://images.pexels.com/photos/3850727/pexels-photo-3850727.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "glucosamine popular joint supplement clinical research",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.pexels.com/photos/2421467/pexels-photo-2421467.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "how just minutes meditation could help medical photography",
     "concept_signature": "could help just meditation minutes photography"
+  },
+  {
+    "source": "unsplash",
+    "asset_id": "YdIpbdnaLOg",
+    "asset_url": "https://images.unsplash.com/photo-1780956185260-148a27b1749c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxNXx8dGlueSUyMGNoaXAlMjByZXZlYWxzJTIwaGlkZGVuJTIwc2NpZW50aWZpYyUyMHZpc3VhbGl6YXRpb258ZW58MHwxfHx8MTc5ODc0OTM0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "query": "tiny chip reveals hidden scientific visualization",
+    "concept_signature": "chip hidden reveals scientific tiny visualization"
   }
 ]
