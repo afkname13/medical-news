@@ -1,13 +1,6 @@
 [
   {
     "source": "pexels",
-    "asset_id": "3850727",
-    "asset_url": "https://images.pexels.com/photos/3850727/pexels-photo-3850727.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "glucosamine popular joint supplement clinical research",
-    "concept_signature": "glucosamine joint popular supplement"
-  },
-  {
-    "source": "pexels",
     "asset_id": "29197501",
     "asset_url": "https://images.pexels.com/photos/29197501/pexels-photo-29197501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "query": "glucosamine popular joint supplement medical photography",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.unsplash.com/photo-1780956185260-148a27b1749c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxNXx8dGlueSUyMGNoaXAlMjByZXZlYWxzJTIwaGlkZGVuJTIwc2NpZW50aWZpYyUyMHZpc3VhbGl6YXRpb258ZW58MHwxfHx8MTc5ODc0OTM0MXww&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "tiny chip reveals hidden scientific visualization",
     "concept_signature": "chip hidden reveals scientific tiny visualization"
+  },
+  {
+    "source": "unsplash",
+    "asset_id": "BOhJCyCticE",
+    "asset_url": "https://images.unsplash.com/photo-1772758748833-10a3539f5f13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw2fHx0aW55JTIwY2hpcCUyMHJldmVhbHMlMjBoaWRkZW4lMjB3ZWFrbmVzcyUyMGJpb21lZGljYWwlMjBtZWRpY2FsJTIwcGhvdG9ncmFwaHl8ZW58MHwxfHx8MTc5ODc1NzIzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "query": "tiny chip reveals hidden weakness biomedical medical photography",
+    "concept_signature": "biomedical chip hidden reveals tiny weakness"
   }
 ]
