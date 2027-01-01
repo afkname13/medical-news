@@ -1,12 +1,5 @@
 [
   {
-    "source": "pexels",
-    "asset_id": "29197501",
-    "asset_url": "https://images.pexels.com/photos/29197501/pexels-photo-29197501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "query": "glucosamine popular joint supplement medical photography",
-    "concept_signature": "glucosamine joint photography popular supplement"
-  },
-  {
     "source": "unsplash",
     "asset_id": "xcN1taJ2y0M",
     "asset_url": "https://images.unsplash.com/photo-1581595219315-a187dd40c322?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwyfHxicmFpbiUyMHNjYW5zJTIwcmV2ZWFsJTIwd2hpY2glMjBkaXNvcmRlcnMlMjBtZWRpY2FsJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDB8MXx8fDE3OTA3OTMxNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -1398,5 +1391,12 @@
     "asset_url": "https://images.unsplash.com/photo-1772758748833-10a3539f5f13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHw2fHx0aW55JTIwY2hpcCUyMHJldmVhbHMlMjBoaWRkZW4lMjB3ZWFrbmVzcyUyMGJpb21lZGljYWwlMjBtZWRpY2FsJTIwcGhvdG9ncmFwaHl8ZW58MHwxfHx8MTc5ODc1NzIzOHww&ixlib=rb-4.1.0&q=80&w=1080",
     "query": "tiny chip reveals hidden weakness biomedical medical photography",
     "concept_signature": "biomedical chip hidden reveals tiny weakness"
+  },
+  {
+    "source": "unsplash",
+    "asset_id": "lDnTxZfxyVE",
+    "asset_url": "https://images.unsplash.com/photo-1791016525010-6087adbbe734?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTI5Mjh8MHwxfHNlYXJjaHwxM3x8YmlvZW5naW5lZXJzJTIwaW5zcGVjdGluZyUyMHRyYW5zcGFyZW50JTIwbWljcm9mbHVpZGljJTIwb3JnYW4lMjBjaGlwJTIwbWVkaWNhbCUyMHBob3RvZ3JhcGh5fGVufDB8MXx8fDE3OTg3NzU0NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "query": "bioengineers inspecting transparent microfluidic organ chip medical photography",
+    "concept_signature": "bioengineers chip inspecting microfluidic organ transparent"
   }
 ]
